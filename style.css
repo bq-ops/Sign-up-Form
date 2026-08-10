@@ -1,0 +1,265 @@
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+body {
+  line-height: 1;
+}
+ol,
+ul {
+  list-style: none;
+}
+blockquote,
+q {
+  quotes: none;
+}
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+  content: "";
+  content: none;
+}
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+body {
+  font-family: "Roboto Condensed", sans-serif;
+  display: flex;
+  height: 100vh;
+  flex-direction: row;
+  background-color: #edecec;
+  overflow: hidden;
+}
+
+.left-side {
+  position: relative;
+  flex: 0 0 33%;
+  width: 33%;
+  height: 100vh;
+  overflow: hidden;
+}
+.leaf-image {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.logo {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-grow: 1;
+  padding: 10px;
+  width: 100%;
+  position: absolute;
+  color: white;
+  left: 0;
+  top: 20%;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+.logo img {
+  height: 120px;
+  width: auto;
+}
+.logo-text {
+  font-weight: bold;
+  font-size: 100px;
+}
+
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  flex: 1;
+}
+.topbar,
+.bbar {
+  flex-shrink: 0;
+  height: 40px;
+}
+.fields {
+  width: 100%;
+  background-color: white;
+  padding: 16px 32px;
+  flex: 2;
+}
+.header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 24px 32px;
+  flex: 1;
+}
+.footer {
+  padding: 16px 32px;
+  flex: 1;
+}
+.header h2 {
+  font-weight: bold;
+  font-size: 20px;
+}
+legend {
+  font-size: 25px;
+  padding: 20px 0px;
+}
+
+.bottomheader {
+  padding-top: 24px;
+}
+
+i {
+  font-style: italic;
+}
+button {
+  border: none;
+  border-radius: 8px;
+  width: 25%;
+  height: 40px;
+  color: rgb(237, 237, 237);
+  background-color: #596d48;
+  margin-bottom: 25px;
+  font-family: "Roboto Condensed", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+}
+.ins {
+  display: flex;
+  flex-direction: row;
+  gap: 8px 24px;
+  flex-wrap: wrap;
+}
+label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 16px;
+}
+input {
+  border: 2px solid #e5e7eb;
+  width: 75%;
+  height: 25px;
+  padding: 8px 10px;
+  border-radius: 4px;
+}
+
+input:user-invalid {
+  border: 2px solid red;
+}
+input:focus {
+  border: 2px solid blue;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+}
+.field {
+  flex: 1 1 45%;
+}
+.footer p {
+  font-weight: 500;
+}
+p a {
+  text-decoration: none;
+  color: #596d48;
+}
